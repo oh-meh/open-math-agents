@@ -3,12 +3,16 @@ import Mathlib
 /-!
 # Is 328 the maximum population for eleven adaptive quantitative tests?
 
-Source: https://arxiv.org/abs/2609.38489, Sections 2 and 3.4.
+Source: https://arxiv.org/abs/2609.38489, Sections 2, 3 and 5.
 Credit: @oh-meh
 
-Karpelevitch proves that eleven tests suffice for 328 items and asks whether
-this population is maximal. The theorem states the affirmative answer to
-that yes/no question. Each test counts the defectives in a chosen subset.
+Karpelevitch determines the exact maxima for zero through ten tests.
+This file addresses the eleven-test question in Section 3.4. The paper
+gives a computer-checked strategy for 328 items and leaves open whether
+a larger population is possible, without predicting either answer.
+
+We state the affirmative answer so that the known construction supplies
+the lower bound and a strategy for 329 items would refute the upper bound.
 -/
 
 namespace OMA.S_arxiv_2609_38489
